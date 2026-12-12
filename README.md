@@ -28,6 +28,7 @@ I am a B.Tech Computer Science graduate from APJ Abdul Kalam Technological Unive
 ### 📫 Let's Connect!
 
 * **Location:** Kerala, India
-* **Email:** [augustusoff01@gmail.com](mailto:augustusoff01@gmail.com)
-* **LinkedIn:** [LinkedIn](www.linkedin.com/in/augustus-francis-7a4521398)
+* **Email:** augustusoff01@gmail.com
+* **Mobile:** +91 7907796600
+* **LinkedIn:** [LinkedIn](www.linkedin.com/in/augustusfrancis)
 * **Portfolio:** [Portfolio](https://augustusfrancis.github.io/Portfolio/)
